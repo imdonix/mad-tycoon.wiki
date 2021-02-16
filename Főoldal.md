@@ -1,7 +1,7 @@
 # Mad Tycoon
 Egy valós idejű vidámpark szimulátort.
 
-- Feladat leírása
+- [Feladat leírása](https://szofttech.inf.elte.hu/szt-c-2020212/group-02/mad-tycoon/-/wikis/Feladat-le%C3%ADr%C3%A1sa)
 
 ## Dokumentáció
 - GUI wireframe (TODO)
