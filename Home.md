@@ -6,4 +6,4 @@ Egy valós idejű vidámpark szimulátort.
 ## Dokumentáció
 - GUI wireframe (TODO)
 - UML class diagram (TODO)
-- Use case diagram (TODO)
+- [Use case diagram](https://szofttech.inf.elte.hu/szt-c-2020212/group-02/mad-tycoon/-/wikis/Use-case-digramm)
