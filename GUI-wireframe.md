@@ -12,7 +12,7 @@ A felület alapvetően 2 részből áll:
 - Piros: A tényleges canvas, ide építkezhet a játékos, itt jelennek meg a megépített játékok/dekorációs cikkek/boltok.
 - Kék: A HUD, itt különböző gombok, valamint adatok találhatóak.
 
-![hud_gui_nums](uploads/d3593cfe93959af1268a75ca2919bb86/hud_gui_nums.jpg)
+![hud_gui_v3_nums](uploads/61dd61937fce87802c5dde69388f116c/hud_gui_v3_nums.jpg)
 - 1: A játékok vásárlási menünyitója.
 - 2: A dekorációk vásárlási menünyitója.
 - 3: Az útépítés vásárlási menünyitója.
@@ -21,8 +21,10 @@ A felület alapvetően 2 részből áll:
 - 6: A játékos, azaz ebben az esetben a vidámpark teljes rendelkezésre álló vagyona.
 - 7: A parkban tartózkodó emberek összesített vidámsága. (mellette hogy az előző értékhez képest nőtt, vagy csökkent ez az érték)
 - 8: A játék kezdete óta eltelt idő. (ez valós időt mér)
-- 9: Innen is elérhető a beállítások menü, ahol a játék alapvető beállításai érhetőek el.
-- 10: A játékot ezzel a gombbal lehet bezárni.
+- 9: Az idő elindítása/megállítása.
+- 10: Az idő felgyorsítása.
+- 11: Innen is elérhető a beállítások menü, ahol a játék alapvető beállításai érhetőek el.
+- 12: A játékot ezzel a gombbal lehet bezárni.
 
 ## Vásárlási/Statisztikai menük, Kezelő
 ![shop_nums](uploads/c44de3fcb545a8ab108782792405240e/shop_nums.jpg)
