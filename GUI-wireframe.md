@@ -1,4 +1,3 @@
-# GUI wireframe
 A képeken látható piros színű számok a magyarázatot szolgálják, a végleges változatban nem szerepelnek.
 
 ## Menü
