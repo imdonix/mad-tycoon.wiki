@@ -7,4 +7,4 @@ Egy valós idejű vidámpark szimulátort.
 - [GUI wireframe](/GUI-wireframe)
 - [UML class diagram](/UML-digram)
 - [Use case diagram](/Use-case-digramm)
-- User story (TODO)
+- [User story](/User-story)
