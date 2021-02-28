@@ -5,6 +5,6 @@ Egy valós idejű vidámpark szimulátort.
 
 ## Dokumentáció
 - [GUI wireframe](https://szofttech.inf.elte.hu/szt-c-2020212/group-02/mad-tycoon/-/wikis/GUI-wireframe)
-- [UML class diagram](https://szofttech.inf.elte.hu/szt-c-2020212/group-02/mad-tycoon/-/wikis/UML-digram)
+- [UML class diagram](/UML-digram)
 - [Use case diagram](https://szofttech.inf.elte.hu/szt-c-2020212/group-02/mad-tycoon/-/wikis/Use-case-digramm)
 - User story (TODO)
