@@ -11,4 +11,4 @@ Egy valós idejű vidámpark szimulátort.
 
 ## Részletes leírások
 
-- [Fájl struktúra](/TODO)
+- [Fájl struktúra](/File-Structure)
