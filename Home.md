@@ -8,3 +8,7 @@ Egy valós idejű vidámpark szimulátort.
 - [UML class diagram](/UML-digram)
 - [Use case diagram](/Use-case-digramm)
 - [User story](/User-story)
+
+## Részletes leírások
+
+- [Fájl struktúra](/TODO)
