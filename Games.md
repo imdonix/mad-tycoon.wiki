@@ -1,6 +1,6 @@
 # Játékok
 
-A játék "sötét" stílusából adandóan a játékok nem mindig adnak pozitív hatást. Minden játéknak van egy negatív oldala is. A játékos feladata ezt ki egyensúlyozni.
+A játék "sötét" stílusából adandóan a játékok nem mindig pozitív hatással vannal a vendégekre. Minden játéknak van egy negatív oldala is. A játékos feladata ezt kiegyensúlyozni ezáltal a vendégek kedvét fenttartani.
 
 ## Coin flip
 - Méret: 2 x 2
