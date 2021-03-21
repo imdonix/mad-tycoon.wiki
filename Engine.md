@@ -9,7 +9,7 @@ The main loop where the business logic happens. You can found this in `World`, `
 
 ### What is `deltaTime` (aka dt)
 The delta time describes how much time left since the last update in `seconds`.\
-Which mean if you want to create a "timer" you have to do something like that:
+Which mean if you want to create a "timer" you have to do something like this:
 ```java
 void update(float dt)
 {
