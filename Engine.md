@@ -16,6 +16,9 @@ void update(float dt)
    time+=dt;
 }
 ```
+This will make the loop not dependent to the frame rate. For example:\
+In 5 fps: time = 0.2 + 0.2 + 0.2 + 0.2 + 0.2 = 1
+In 4 fps: time = 0.25 + 0.25 + 0.25 0.25 = 1
 
 ## Render
 Here the `GameObject` get rendered to the canvas
