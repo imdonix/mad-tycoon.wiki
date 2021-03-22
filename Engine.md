@@ -46,6 +46,32 @@ Here the entity has to reach the position before it can do the interaction.
 ## Example
 
 ```java
+public class BuyFood extends GoTask<Visitor, Restaurant>
+{
+    public Play(Visitor entity, Restaurant target) {
+        super(entity, target);
+    }
+
+    @Override
+    protected void start(){}
+
+    @Override
+    protected void interact()
+    {
+        try {
+            target.buyFood(entity);
+            entity.setTask(new Eat(entity));
+        } catch (NoCoverageException e)
+        {
+            System.out.println(String.format("%s has no money for food", entity));
+            entity.setTask(new LeavePark(entity));
+        }
+    }
+}
+```
+
+
+```java
 public class Eat extends WaitTask
 {
     public static final float EAT_TIME = 3F;
@@ -68,5 +94,4 @@ public class Eat extends WaitTask
         entity.addFood(FOOD_AMOUNT);
     }
 }
-
 ```
