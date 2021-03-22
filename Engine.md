@@ -26,3 +26,5 @@ Here the `GameObject`s get rendered to the canvas, this based on the `getPositio
 
 ## GUI
 Here the `World` state get's draw to the HUD bar.
+
+# Tasks
