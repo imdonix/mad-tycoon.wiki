@@ -2,7 +2,7 @@
 ![to](uploads/1e05570c126079dfa60424e24b02e46c/to.png)
 
 ## Destroy
-Here the objects get removed from the game witch was marked by `destroy(obj)` in the last update.\
+Here the objects get removed from the game witch was marked by `World.destroy(obj)` in the last update.\
 (We cant remove immediately coz its locked by the iterator)
 ## Update
 The main loop where the business logic happens. You can found this in `World`, `GameObject`. `Task`, by the `update(float dt)`
