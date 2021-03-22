@@ -54,7 +54,10 @@ public class BuyFood extends GoTask<Visitor, Restaurant>
     }
 
     @Override
-    protected void start(){}
+    protected void start()
+    {
+       //You don't have set the WALK animation coz the GoTask will.
+    }
 
     @Override
     protected void interact()
