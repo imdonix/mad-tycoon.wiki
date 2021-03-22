@@ -28,3 +28,45 @@ Here the `GameObject`s get rendered to the canvas, this based on the `getPositio
 Here the `World` state get's draw to the HUD bar.
 
 # Tasks
+
+- You can control entities by assigning tasks. 
+- The entity always looking for a task new task if it does't have one via `getNewTask`. 
+- The task can be over set before the previous is done by `Entity.setTask`
+
+A Task has 2 state witch are `doing` and `interact`, the doing is abstracted into 2 types:
+
+## `WaitTask`
+
+Here the entity has to wait for `x` sec before it can do the interaction.
+
+## `GoTask`
+
+Here the entity has to reach the position before it can do the interaction.
+
+## Example
+
+```java
+public class Eat extends WaitTask
+{
+    public static final float EAT_TIME = 3F;
+    public static final float FOOD_AMOUNT = 0.5F;
+
+
+    public Idle(Entity entity) {
+        this(entity, EAT_TIME);
+    }
+
+    @Override
+    protected void start()
+    {
+        entity.getSprite().setState(AnimatedSprite.EAT);
+    }
+
+    @Override
+    protected void interact()
+    {
+        entity.addFood(FOOD_AMOUNT);
+    }
+}
+
+```
