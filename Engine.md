@@ -30,7 +30,8 @@ Here the `World` state get's draw to the HUD bar.
 # Tasks
 
 - You can control entities by assigning tasks. 
-- The entity always looking for a task new task if it does't have one via `getNewTask`. 
+- The entity always looking for a task new task if it does't have one via `Entity.getNewTask`. 
+- The task is done after the `Task.interact` happen.
 - The task can be over set before the previous is done by `Entity.setTask`
 
 A Task has 2 state witch are `doing` and `interact`, the doing is abstracted into 2 types:
