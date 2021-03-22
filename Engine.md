@@ -22,7 +22,7 @@ In 5 fps: time = 0.2 + 0.2 + 0.2 + 0.2 + 0.2 = 1
 In 4 fps: time = 0.25 + 0.25 + 0.25 0.25 = 1
 ```
 ## Render
-Here the `GameObject` get rendered to the canvas
+Here the `GameObject`s get rendered to the canvas, this based on the `getPosition` and `getLayer`
 
 ## GUI
 Here the `World` state get's draw to the HUD bar.
