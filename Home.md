@@ -14,3 +14,5 @@ Egy valós idejű vidámpark szimulátort.
 - [Játék motor](/Engine)
 - [Fájl struktúra](/File-Structure)
 - [Játékok](/Games)
+
+## Felhasználói útmutató
