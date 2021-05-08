@@ -17,5 +17,5 @@ Egy valós idejű vidámpark szimulátort.
 
 ## Felhasználói útmutató
 
--  [Videó](/Video) (TODO)
+-  [Videó](/Video)
 -  [Felhasználói felület](/???) (TODO)
