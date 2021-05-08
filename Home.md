@@ -9,7 +9,7 @@ Egy valós idejű vidámpark szimulátort.
 - [Use case diagram](/Use-case-digramm)
 - [User story](/User-story)
 
-## Részletes leírások
+## Fejlesztői leírás
 
 - [Játék motor](/Engine)
 - [Fájl struktúra](/File-Structure)
