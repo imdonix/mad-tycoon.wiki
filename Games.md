@@ -9,3 +9,14 @@ A játék "sötét" stílusából adandóan a játékok nem mindig pozitív hat�
 - Müködés: Dupla vagy semmi az egyik látogatónak a nyeremény 20%-át park viszi.
 - Eredmény: A nyertesnek .3-vel nő, a vesztesnek -.1 csökken a kedve.
 
+## Roundabout
+- Méret: 4 x 4
+- Kapacitás : 5 
+- Belépő: 100$ - 200$
+- Eredmény: A nyertesnek .3-vel nő.
+
+## Ghostcastle
+- Méret: 3 x 4
+- Kapacitás : 10 
+- Belépő: 50$ - 150$
+- Eredmény: A nyertesnek .2-vel nő,.
