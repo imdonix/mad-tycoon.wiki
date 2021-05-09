@@ -35,3 +35,4 @@
  - ![close_button](uploads/ee4a8af95d1892df0eafa77e145acbba/close_button.png) Bezárja az épületet.
  - ![rotate](uploads/cd7b63081b19be15d5bd237dc8ed49e6/rotate.png) Elforgatja az épületet.
  - ![interviews](uploads/44f2baff1832b0a31e535a479abe31a5/interviews.png) Megkezdi az interjúztatást.
+ - ![exit](uploads/af23bbb448dca82b80763dd9335893cb/exit.png) Bezárja a menüt
