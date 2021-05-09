@@ -18,4 +18,4 @@ Egy valós idejű vidámpark szimulátort.
 ## Felhasználói útmutató
 
 -  [Videó](/Video)
--  [Felhasználói felület](/???) (TODO)
+-  [Felhasználói felület](/Felhasználói felület)
