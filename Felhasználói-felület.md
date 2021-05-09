@@ -27,7 +27,7 @@
  - ![firepit_buy](uploads/b37890bbf5545eaf9b1dcbb45dbdbdfc/firepit_buy.png) Tábortüzet lehet vele lehelyezni.
  - ![shop_back](uploads/41cc0cd92c874bdebd8140e14a807658/shop_back.png) Visszavisz az eredeti HUD gombjaira.
 
-##Felugró menü gombjai
+## Felugró menü gombjai
  - ![destroy_button](uploads/9da8b31a636565bc744c5c84f55e5d2b/destroy_button.png) Megsemmisíti az épületet.
  - ![minus_button](uploads/ad71d1e68f27e6453b685a2785c4dce0/minus_button.png) Lentebb viszi az értéket.
  - ![plus_button](uploads/6afa90a995a59a26e55c566ae61b73c7/plus_button.png) Megemeli az értéket.
