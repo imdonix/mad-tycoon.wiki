@@ -16,3 +16,22 @@
  - ![speed_up_button](uploads/bef8e98ff6f54faf0ef1afe8db0c0b2f/speed_up_button.png) Felgyorsítja a játékot (Max 5x).
  - ![game_settings_button](uploads/ff457c28354ee222da4ac669fc86eafa/game_settings_button.png) A beállításokat nyitja.
  - ![exit](uploads/0f8e8145a746036b51f8a09527366688/exit.png)  Bezárja a játékot.
+## HUD extra gombjai
+ - ![coin_flip_buy](uploads/9e8171493ede7593ea9007b55d7beed9/coin_flip_buy.png) A CoinFlip nevű játékot lehet vele építeni.
+ - ![round_buy](uploads/cffae74f778a8db66ae9fc30cd088af2/round_buy.png) A Körhintát lehet vele építeni.
+ - ![castle_buy](uploads/485b45023edf3a6471ac75dff1a29a53/castle_buy.png) A Kastélyt lehet vele építeni.
+ - ![shop_buy](uploads/cc6343e32e7245fbddbfcb6faaee02cf/shop_buy.png) A boltot lehet vele építeni.
+ - ![bush_buy](uploads/70d6f7e578071d491682732056e29cfe/bush_buy.png) Bokrot lehet vele lehelyezni.
+ - ![stick_buy](uploads/6db8586669e4f22059bd40351066c7b6/stick_buy.png) Világító bokrot lehet vele lehelyezni.
+ - ![flower_buy](uploads/7d5aa8dd329185e3908f433c0ea60ad4/flower_buy.png) Virágot lehet vele lehelyezni.
+ - ![firepit_buy](uploads/b37890bbf5545eaf9b1dcbb45dbdbdfc/firepit_buy.png) Tábortüzet lehet vele lehelyezni.
+ - ![shop_back](uploads/41cc0cd92c874bdebd8140e14a807658/shop_back.png) Visszavisz az eredeti HUD gombjaira.
+
+##Felugró menü gombjai
+ - ![destroy_button](uploads/9da8b31a636565bc744c5c84f55e5d2b/destroy_button.png) Megsemmisíti az épületet.
+ - ![minus_button](uploads/ad71d1e68f27e6453b685a2785c4dce0/minus_button.png) Lentebb viszi az értéket.
+ - ![plus_button](uploads/6afa90a995a59a26e55c566ae61b73c7/plus_button.png) Megemeli az értéket.
+ - ![open_button](uploads/0eead97e68041e5e66544a4b58fe3998/open_button.png) Kinyitja az épületet.
+ - ![close_button](uploads/ee4a8af95d1892df0eafa77e145acbba/close_button.png) Bezárja az épületet.
+ - ![rotate](uploads/cd7b63081b19be15d5bd237dc8ed49e6/rotate.png) Elforgatja az épületet.
+ - ![interviews](uploads/44f2baff1832b0a31e535a479abe31a5/interviews.png) Megkezdi az interjúztatást.
