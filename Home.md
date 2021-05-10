@@ -1,21 +1,21 @@
 # Mad Tycoon
 Egy valós idejű vidámpark szimulátort.
 
-- [Feladat leírása](/Feladat-le%C3%ADr%C3%A1sa)
+- [Feladat leírása](/imdonix/mad-tycoon/wiki/Feladat-le%C3%ADr%C3%A1sa)
 
 ## Dokumentáció
-- [GUI wireframe](/GUI-wireframe)
-- [UML class diagram](/UML-digram)
-- [Use case diagram](/Use-case-digramm)
-- [User story](/User-story)
+- [GUI wireframe](/imdonix/mad-tycoon/wiki/GUI-wireframe)
+- [UML class diagram](/imdonix/mad-tycoon/wiki/UML-digram)
+- [Use case diagram](/imdonix/mad-tycoon/wiki/Use-case-digramm)
+- [User story](/imdonix/mad-tycoon/wiki/User-story)
 
 ## Fejlesztői leírás
 
-- [Játék motor](/Engine)
-- [Fájl struktúra](/File-Structure)
-- [Játékok](/Games)
+- [Játék motor](/imdonix/mad-tycoon/wiki/Engine)
+- [Fájl struktúra](/imdonix/mad-tycoon/wiki/File-Structure)
+- [Játékok](/imdonix/mad-tycoon/wiki/Games)
 
 ## Felhasználói útmutató
 
--  [Videó](/Video)
--  [Felhasználói felület](/Felhasználói-felület)
+-  [Videó](/imdonix/mad-tycoon/wiki/Video)
+-  [Felhasználói felület](/imdonix/mad-tycoon/wiki/Felhasználói-felület)
